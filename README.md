@@ -22,7 +22,7 @@ Live page: https://amerkarim8.github.io/Amer-Karim-Friction-Brake/
 
     t = I ω / T
 
-A 50 kg rotor with a 0.15 m radius of gyration stops in 1.2621 s over 6.311 turns, giving up 3.5 kJ.
+A 50 kg rotor with a 0.15 m radius of gyration stops in 1.2621 s over 6.311 turns, giving up 2.22 kJ.
 
 ## Refusals (all in Arabic)
 
